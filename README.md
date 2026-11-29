@@ -5,8 +5,8 @@
 Now you can safely clone the course project:
 
 ```bash
-git clone git@github.com:ps22373/assignment12.git
-cd assignment12
+git clone git@github.com:ps22373/assignment13.git
+cd assignment13
 ```
 
 ---
